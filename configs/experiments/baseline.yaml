@@ -1,0 +1,16 @@
+# Baseline experiment settings for CNN training
+experiment_name: cnn_baseline
+model: simple_cnn
+training:
+  epochs: 10
+  batch_size: 32
+  learning_rate: 0.001
+  image_size: 224
+data:
+  directory: data/processed
+  augmentations:
+    horizontal_flip: true
+    rotation_degrees: 0
+logging:
+  save_dir: reports/deep_learning
+  checkpoint_name: simple_cnn.pt
